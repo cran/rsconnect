@@ -1,6 +1,6 @@
-38dbcd56abfd1b4cea916b5ad921a5d0 *DESCRIPTION
+3343eca87768650ae92a5965e4b56413 *DESCRIPTION
 94c78804095c7dd26548bb0f035288ec *NAMESPACE
-41ceb8a0e301af4946e892c3f0e73f5d *NEWS.md
+6db385d55d1426050d3b0b8fdd6b524a *NEWS.md
 ac3e076f45c82f9272784163dac38889 *R/account-find.R
 341cfd5ddd8cd22b2e75c2cd97cca596 *R/accounts.R
 541a737d880b0426149cbcea55b11a2d *R/appDependencies.R
@@ -8,7 +8,7 @@ ac3e076f45c82f9272784163dac38889 *R/account-find.R
 f32e3ef2c444b8e37f6306ddbb6cfcd9 *R/appMetadata.R
 404f5bc28e477d820ede3a0d337d5fb2 *R/applications.R
 5e52a17200ef1e126a7b76d73986fd09 *R/auth.R
-2802dfb399c351f4558269d6fc878bef *R/bundle.R
+b8991fa53e2866e7c888ced06f78de5a *R/bundle.R
 67606888194ddeaa73dc83d17524ec13 *R/bundleFiles.R
 6712c3f9bedfb22b4abd7e5200bed004 *R/bundlePackage.R
 48483f0e1688b2378094004f5f473ebd *R/bundlePackagePackrat.R
@@ -235,12 +235,12 @@ c09665ca94335717baac964cf39f836b *tests/testthat/shinyapp-with-browser/server.R
 86bdd85fe7f0223b0a366debb21beb38 *tests/testthat/static-with-quarto-yaml/slideshow.html
 7b0051124c431c4ca17c3cfe73bdf689 *tests/testthat/test-account-find.R
 54b2851df6498597bb074ffb486f07c3 *tests/testthat/test-accounts.R
-10bd29b1616abc4bc94fa575a3cc66ad *tests/testthat/test-appDependencies.R
+2c71c29d5525bb46908c9e7787320d27 *tests/testthat/test-appDependencies.R
 71e63b0fbe594bdfbfc685bd53c9ef74 *tests/testthat/test-appMetadata-quarto.R
 18942a511235c9df56ddb7e434849cbc *tests/testthat/test-appMetadata.R
 b0da3ba453c8facbc6ce988136c0e211 *tests/testthat/test-applications.R
 1734063c57801439b7fcc765a346c6b7 *tests/testthat/test-auth.R
-6f6cc368e9df9c5b344aa1bff2c9a748 *tests/testthat/test-bundle.R
+c339ed557af23453916e5aa534451a1d *tests/testthat/test-bundle.R
 40b2e3edecc5509ea3d4d44e8a7a0f7d *tests/testthat/test-bundleFiles.R
 0319188a8267f296783fc72b960ac3b9 *tests/testthat/test-bundleNodejs.R
 9c054c09c5add011b810fdacf6fe6a9c *tests/testthat/test-bundlePackage.R
